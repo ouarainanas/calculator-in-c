@@ -4,11 +4,12 @@
 
 int main(void)
 {
-    int i;
     float a,b,c;
-    char k;
-    i=1;
-    while(i<3){
+    char k,q;
+    start:
+    printf("to use the calculator press 'g' to exit press 'q'");
+    scanf("%c",&q);
+    if (q==g){
     printf("number 1:");
     scanf("%f",&a);
     printf("operator( / or * or + or -):");
@@ -32,8 +33,13 @@ int main(void)
     }
     if(valid){
         printf("%.2f \n",c);
-    i++;
     }
+    }
+    else if(q==q)
+        break;
+    else {
+        printf("wrong! press either g or q.");
+        goto start;
     }
 
 
